@@ -2,7 +2,7 @@
 
 Zero-dependency, single-file CLI tools for marketing platforms that don't ship their own.
 
-Every CLI is a standalone Node.js script (Node 18+) with no `npm install` required — just `chmod +x` and go.
+Every CLI is a standalone Node.js script (Node 18+) with no `pnpm install` required — just `chmod +x` and go.
 
 ## Install
 

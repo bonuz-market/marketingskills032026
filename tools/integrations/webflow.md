@@ -148,7 +148,7 @@ const item = await webflow.collections.items.createItem(collectionId, {
 
 ```bash
 # Install
-npm install -g @webflow/webflow-cli
+pnpm add -g @webflow/webflow-cli
 
 # Login
 webflow login

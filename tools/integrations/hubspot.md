@@ -119,7 +119,7 @@ Authorization: Bearer {access_token}
 
 ```bash
 # Install
-npm install -g @hubspot/cli
+pnpm add -g @hubspot/cli
 
 # Initialize project
 hs init

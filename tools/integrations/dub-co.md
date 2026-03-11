@@ -95,7 +95,7 @@ POST https://api.dub.co/links/bulk
 ### Install
 
 ```bash
-npm install dub
+pnpm add dub
 ```
 
 ### Usage

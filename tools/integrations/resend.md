@@ -96,7 +96,7 @@ POST https://api.resend.com/domains/{domain_id}/verify
 ### Install
 
 ```bash
-npm install resend
+pnpm add resend
 ```
 
 ### Usage
